@@ -117,7 +117,7 @@
 
 ### 7단계 — 측정 · 모니터링
 - k6 설치, `load-test/ranking-get.js`로 로컬 `GET /api/scores/top` 부하 테스트 (50 VU · 30초)
-- 기준 수치: 약 408 req/s, p95 약 18ms, 오류 0% (`load-test/results/baseline-ranking.md`)
+- 기준 수치: 약 393 req/s, p95 약 30.6ms, 오류 0% (`load-test/results/comparison.md`)
 - CloudWatch 경보: SNS 주제 `tetris-alerts` + CPU ≥ 80% + StatusCheckFailed ≥ 1 (메일 알림)
 
 ### 트래픽 관리 (`feature/traffic`)

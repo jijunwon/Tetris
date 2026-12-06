@@ -6,7 +6,7 @@
 - [x] 랭킹 1~3위 강조: 1위 금색, 2위 은색, 3위 동색, 1위 순위 숫자 자리에 작은 왕관 아이콘 (`Ranking.jsx`, 세 테마 모두 잘 보이는 색으로)
 
 7단계 (트래픽 관리 · 실시간 랭킹, 자세한 내용은 `PLAN.md` 7단계)
-- [x] 개선 전 기준 수치 남기기: k6로 랭킹 조회 부하 테스트 (로컬) — ~408 req/s, p95 ~18ms, 오류 0%
+- [x] 개선 전 기준 수치 남기기: k6로 랭킹 조회 부하 테스트 (로컬) — ~393 req/s, p95 ~30.6ms, 오류 0%
 - [x] CloudWatch 경보: CPU 80% 이상, 상태 검사 실패 시 메일 (SNS `tetris-alerts`)
 - [x] `feature/traffic`: Nginx gzip + 정적 파일 캐시 헤더 + rate limit(로그인·가입·점수 저장), 429 안내, 랭킹 캐시 (EC2에 `deploy/nginx/` 적용·reload 완료)
 - [ ] `feature/realtime-ranking`: 탭 복귀 시 갱신 + SSE로 랭킹 실시간 반영
